@@ -1,0 +1,7 @@
+# Copy to profile/leak-denylist.txt (gitignored) and list what must never be committed.
+# One extended regex per line, case-insensitive. Examples:
+# yourcompany
+# yourcompany\.com
+# Customer Name One
+# \bABC-[0-9]+\b
+# local-test-password

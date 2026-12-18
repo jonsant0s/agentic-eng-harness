@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to profile/pr-rules.json (gitignored) and edit. Used by hooks/pr-guard.py and evals/scripts/pr-body-check.py.",
+  "required_headers": [
+    "## Describe your changes",
+    "## Checklist before requesting a review"
+  ],
+  "forbidden": [
+    "Generated with"
+  ],
+  "no_em_dash": true,
+  "em_dash_allowed_line_prefixes": [
+    "QA plan:"
+  ],
+  "max_change_bullets": 5,
+  "require_draft": true
+}

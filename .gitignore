@@ -1,0 +1,16 @@
+# Your environment's details never get committed.
+profile/profile.md
+profile/style/
+profile/leak-denylist.txt
+profile/pr-rules.json
+
+# Real eval data stays on your machine.
+evals/golden/*
+!evals/golden/.gitkeep
+evals/runs/
+
+__pycache__/
+.DS_Store
+
+# Filled in by /capture-eval with real tickets.
+evals/watch-list.md
